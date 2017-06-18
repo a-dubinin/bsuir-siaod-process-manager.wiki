@@ -27,3 +27,49 @@
 ***
 
 ### Результаты работы программы
+Главное меню программы (очередь пуста):
+
+![001](https://user-images.githubusercontent.com/29377493/27263707-b8f0420a-5477-11e7-8724-3eb54c449f73.png)
+
+Главное меню программы (в очереди есть элементы):
+
+![002](https://user-images.githubusercontent.com/29377493/27263709-b9174f62-5477-11e7-8016-291bc533f25e.png)
+
+Добавление нового элемента в очередь:
+
+![003](https://user-images.githubusercontent.com/29377493/27263713-b91a2502-5477-11e7-9fca-9d63fa3a73e6.png)
+
+Список элементов очереди (ни один процесс на выполнение не отправлялся, очередь не отсортирована по приоритету):
+
+![004](https://user-images.githubusercontent.com/29377493/27263710-b918f790-5477-11e7-9bce-0623ec6fa6df.png)
+
+Изменение приоритета процесса:
+
+![005](https://user-images.githubusercontent.com/29377493/27263711-b919cefe-5477-11e7-856e-52a15047607c.png)
+![006](https://user-images.githubusercontent.com/29377493/27263712-b919fadc-5477-11e7-8f31-8eaf9fa8998a.png)
+
+Удаление элемента из очереди:
+
+![007](https://user-images.githubusercontent.com/29377493/27263708-b90ae27c-5477-11e7-9fda-17d93e009886.png)
+![008](https://user-images.githubusercontent.com/29377493/27263714-b926163c-5477-11e7-8eff-06c48e291b2e.png)
+
+Процесс из очереди взят на выполнение и завершился за выделенное время:
+
+![009](https://user-images.githubusercontent.com/29377493/27263715-b9324fc4-5477-11e7-8036-3d5df230ef03.png)
+![010](https://user-images.githubusercontent.com/29377493/27263717-b935fcfa-5477-11e7-891c-cf109cd05d09.png)
+
+Очередь после успешной отработки процесса (_PID 1_ удален из очереди):
+
+![011](https://user-images.githubusercontent.com/29377493/27263718-b9376e8c-5477-11e7-86d7-3ea8c9453fbd.png)
+
+Процесс из очереди взят на выполнение и не завершился за выделенное время:
+
+![012](https://user-images.githubusercontent.com/29377493/27263716-b9352280-5477-11e7-943b-8b500624c80a.png)
+
+Очередь после обработки такого процесса (_PID 4_ повторно добавлен в очередь):
+
+![013](https://user-images.githubusercontent.com/29377493/27263719-b939612e-5477-11e7-97e6-420b4cdd7089.png)
+
+Выход из программы (интерфейс подтверждения выхода):
+
+![014](https://user-images.githubusercontent.com/29377493/27263720-b942156c-5477-11e7-821c-7962b614fd77.png)
